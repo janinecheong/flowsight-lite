@@ -1,11 +1,19 @@
 # FlowSight Lite — Local Setup
 
-How to run FlowSight Lite and its automated tests on your own computer. For an overview of the project, see [README.md](README.md).
+How to run FlowSight Lite and its automated tests on your own computer. For an overview of the project, see [README.md](README.md). To try the app without installing anything, use the [live application](https://flowsight-lite.streamlit.app).
 
 ## Requirements
 
 - Python 3.12
-- Commands below are for Windows PowerShell, run from the project folder.
+- Git
+- Commands below are for Windows PowerShell.
+
+## Get the code
+
+```powershell
+git clone https://github.com/janinecheong/flowsight-lite.git
+cd flowsight-lite
+```
 
 ## Install
 

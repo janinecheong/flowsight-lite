@@ -2,6 +2,8 @@
 
 FlowSight Lite is a customer operations and cash flow intelligence application designed to help hardware and connected-device businesses monitor operational expenses, identify potential cash shortages, and understand the financial impact of customer support decisions.
 
+**[View the live application](https://flowsight-lite.streamlit.app)** — runs in your browser with fictional sample data; no sign-in required.
+
 **All business data used in this project is fictional and for demonstration purposes only.**
 
 ## The business problem
