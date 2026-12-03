@@ -1,0 +1,30 @@
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Build, coverage and IDE files
+.idea/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# IDE settings
+.vscode/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Operating system files
+.DS_Store
+Thumbs.db

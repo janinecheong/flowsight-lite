@@ -1,0 +1,24 @@
+# Streamlit settings for FlowSight Lite.
+
+[browser]
+# Don't send anonymous usage statistics to Streamlit.
+gatherUsageStats = false
+
+[theme]
+# A calm, nature-inspired light theme. Every text/background pair below has
+# been checked against WCAG AA contrast (4.5:1 for text).
+base = "light"                       # always light, whatever the OS setting
+primaryColor = "#2E7D5B"             # deep green: buttons, sliders, focus (5.0:1 with white)
+backgroundColor = "#F0F3EF"          # sage-tinted page, so white cards stand out
+secondaryBackgroundColor = "#E6EBE5" # sidebar and input fields
+textColor = "#1F2A24"                # near-black with a green tint (13.3:1 on the page)
+borderColor = "#CBD5CC"              # card and widget borders, visible against the page
+showSidebarBorder = true
+font = "sans-serif"                  # Streamlit's default sans-serif font
+baseRadius = "0.75rem"               # softer, rounder corners
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 600
+dataframeHeaderBackgroundColor = "#E3EAE4"  # distinct table header (12.1:1 with text)
+dataframeBorderColor = "#CBD5CC"            # clearer row separators
+redTextColor = "#B83232"             # shortage alert text (5.9:1 on white)
+greenTextColor = "#2E6B4F"           # "no shortage" alert text

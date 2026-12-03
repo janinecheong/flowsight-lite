@@ -1,0 +1,7 @@
+# Application dependencies (pinned to the versions in the project .venv)
+streamlit==1.68.0
+pandas==3.1.2
+plotly==7.2.0
+
+# Testing (kept here so the test suite is reproducible from one file)
+pytest==9.2.0
